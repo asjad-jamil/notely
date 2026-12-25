@@ -117,6 +117,13 @@ body {
     color: white;
 }
 
+.pinTagContainer {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    flex-shrink: 0;
+}
+
 .sort-box {
     padding: 0.25rem 0.5rem 0.25rem 1rem;
     border: 1px solid #e5e7eb;

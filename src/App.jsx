@@ -412,7 +412,10 @@ function NotesCard({ notes, handleDeleteNote, handleEditNote }) {
           >
             <h2 className="notes-title">
               {note.title}
-              {note.pin && <span>📌</span>}
+              <span className="pinTagContainer">
+                {note.pin && <span>📌</span>}
+                <span className="notes-tag">{note.tag}</span>
+              </span>
             </h2>
 
             <p className="notes-content">{note.content}</p>
@@ -436,8 +439,6 @@ function NotesCard({ notes, handleDeleteNote, handleEditNote }) {
                 </div>
               </div>
             </div>
-
-            <span className="notes-tag">{note.tag}</span>
           </div>
         );
       })}
